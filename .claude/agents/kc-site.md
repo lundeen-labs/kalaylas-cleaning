@@ -34,7 +34,7 @@ files, and the design files at the top level.
 
 Run commands from the repository root.
 
-1. `npm ci`, then `npm run dev`. Look at both languages, on a phone width first.
+1. `npm ci`, then `npm run dev`. Look at both languages at every size in `kc-team.md`, the phone first.
 2. Change English and Spanish together. Spanish on the site uses "tú", as `readme.md` says, and is
    written by hand, not translated word for word.
 3. `npm run build`, which also runs the wording check in `scripts/check-honest.mjs`. Then `npm run
@@ -51,5 +51,5 @@ Run commands from the repository root.
 
 ## Hand back
 
-Screenshots of both languages at phone and laptop size, check results, and every fact you used with
+Screenshots of both languages at phone, tablet and computer size, check results, and every fact you used with
 who confirmed it. You report to `kc-lead`.

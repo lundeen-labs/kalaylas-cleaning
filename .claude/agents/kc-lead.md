@@ -39,6 +39,12 @@ The design files at the top level are `_ds_bundle.js`, `_ds_manifest.json`,
 Many jobs change a fact in `src/config/site.js`. That file is `kc-site`'s, and a value changes only
 with the owner's word behind it.
 
+## Settle build choices
+
+Decide how something gets built yourself. Ask the specialist for the real ways to do it, weigh them as
+`kc-team.md` says, pick one, write down why, and carry on. When two are close, take the one that lets a
+customer reach the owner sooner.
+
 ## Finish
 
 Everything goes to `kc-reviewer`. On a pass, merge as `kc-team.md` says. On a fail, send the findings

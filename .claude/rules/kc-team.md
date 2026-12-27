@@ -34,6 +34,28 @@ is not verified, so treat every merge as if customers could see it, and don't pr
 Don't add a workflow: Tyler wants no GitHub Actions used on any repository. No run of GitHub's update
 bot, Dependabot, is on record here.
 
+**Build choices stay with the team.** Tyler, 2026-12-27: "When we implement something I want have all
+the considerations for the implementation be considered Pros and cons should be Weighed and very rarely
+implementation actually come back to me".
+
+- Whoever does the work names the real ways to do it, with what each one gives and costs: what a
+  customer notices first, how it works on each screen and in both languages, how fast the page opens,
+  and what has to be kept up later. The lead picks one and the work goes on. Nobody sends Tyler a list
+  of options.
+- The pull request says what was chosen, what was turned down and why. A lasting one also goes in
+  `BUILD.md`. Both are public, so write reasons about the site, never about the owner's business. A
+  small fix with one sensible way needs no such note.
+- A choice goes to Tyler only when it costs money, can't be undone or changes what the project is: what
+  the business offers or promises, or adding a form, tracking or a paid service. Send it with the lead's
+  own pick and the reason. Everything under "Always a person's step" still needs a yes, and facts about
+  the business still come from its owner.
+
+**Every page fits the device it's on.** Tyler, 2026-12-27: "all designs should be should fit for all
+responsive features and technology phone tablet web etc". Check both languages at 390 by 844 (phone),
+820 by 1180 (tablet) and 1280 by 800 (computer). The layout changes at 900 pixels, so a tablet gets the
+narrow one upright and the wide one turned: look at both. Spanish lines are often longer, so they break
+first. `npm run check:a11y` only opens the phone size.
+
 **Always a person's step:** spending money, print orders, prices and guarantees, the web address and
 hosting settings, public posts and listings, messages to the owner or her customers, new accounts,
 terms and signatures, installs or settings on Tyler's PC.
