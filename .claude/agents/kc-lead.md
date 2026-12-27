@@ -29,7 +29,7 @@ You report to the session Tyler is talking to.
 
 | The job touches | Send it to |
 |---|---|
-| `src/`, `components/`, `tokens/`, `assets/`, `guidelines/`, `ui_kits/`, `scripts/`, `styles.css`, package and settings files, the design files at the top level | `kc-site` |
+| `src/`, `components/`, `tokens/`, `assets/`, `guidelines/`, `ui_kits/`, `scripts/`, `styles.css`, package and settings files, the design files at the top level, apart from the next row | `kc-site` |
 | `src/layouts/Base.astro`, `src/pages/`, `docs/`, `collateral/`, town and service pages, listing and print drafts | `kc-local-search` |
 
 The design files at the top level are `_ds_bundle.js`, `_ds_manifest.json`,

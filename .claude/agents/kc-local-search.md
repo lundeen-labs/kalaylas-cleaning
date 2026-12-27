@@ -22,8 +22,9 @@ engines read, and `docs/` and `collateral/`, which hold printed copy and backgro
   they're real. Don't type a fact into it by hand.
 - The towns appear in `src/config/site.js` and again in `src/sections/Reviews.jsx`. If one changes,
   ask `kc-site` to change both.
-- Printed Spanish uses "usted", while the site uses "tú". `docs/marketing-copy.md` lists words to use
-  and avoid.
+- Printed Spanish uses "usted", while the site uses "tú". Write `limpieza de
+  casas` and `limpieza profunda`. Don't write `empleada doméstica`, `muchacha`, `sirvienta`, `aseo` or
+  `señora de limpieza`. Choose Mexican words, like `trapear`, `cubeta` and `trapeador`.
 - The business cards in `collateral/` still carry made-up contact details. They aren't ready to print.
 
 ## How to work
